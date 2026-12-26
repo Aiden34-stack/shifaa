@@ -20,7 +20,7 @@ input,select,textarea{font:inherit;width:100%;min-height:46px;padding:9px 12px;m
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 // ===== PUT YOUR SUPABASE VALUES HERE (URL + anon/publishable key only) =====
-const SUPA_URL='PASTE_PROJECT_URL', SUPA_KEY='PASTE_ANON_KEY';
+const SUPA_URL='https://lmhejeyvxfsrxowtdeqe.supabase.co', SUPA_KEY='sb_publishable_Us6q_kzB2qQgTxg9pyldrQ_HqoM3cr4';
 const $=s=>document.querySelector(s),L=(a,e)=>S.lang==='ar'?a:e,T=x=>L(x[0],x[1]),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const sb=window.supabase&&SUPA_URL.startsWith('http')?window.supabase.createClient(SUPA_URL,SUPA_KEY):null;
 const pref=(()=>{try{return JSON.parse(localStorage.getItem('shifaa_pref'))||{}}catch(e){return{}}})();
